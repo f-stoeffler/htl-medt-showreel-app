@@ -1,0 +1,12 @@
+version: '3'
+services:
+  app:
+    image: gdr.htl-villach.at/stoefflf/strapi-app-stoefflf:1.0
+    restart: unless-stopped
+
+    networks: 
+      - sys_apps_net
+      
+networks:
+  sys_apps_net:
+    external: true

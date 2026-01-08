@@ -1,0 +1,22 @@
+get http://127.0.0.1:1337/api/projects?populate=deep&pagination[page]=1&filters[$or][0][title][$contains]=HUO&filters[$or][1][users_permissions_users][username][$contains]=HUO&filters[tags][name][$contains]=Medien
+
+###
+get http://127.0.0.1:1337/api/users?populate=deep
+
+###
+GET https://strapi-stoefflf.edulab.htl-villach.at/api/projects?populate=deep
+
+###
+POST https://strapi-stoefflf.edulab.htl-villach.at/api/auth/local HTTP/1.1
+content-type: application/json
+
+{
+    "identifier": "test@test.com",
+    "password": "Password",
+}
+
+###
+GET https://strapi-stoefflf.edulab.htl-villach.at/api/connect/microsoft
+
+###
+GET http://localhost:1337/api/connect/azure_ad_oauth2
